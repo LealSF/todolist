@@ -39,7 +39,7 @@ function showTodo(data) {
             <h3 class="time-activity" ${txColor}>${data.time_activity}</h3>
         </div>
         <article class="item-todo">
-            <h1 class="activity">${data.activity}</h1>
+            <p class="activity">${data.activity}</p>
         </article>
         <article class="action">
             <button class="btn-done">Mark done</button>
